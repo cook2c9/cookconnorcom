@@ -1,0 +1,45 @@
+export const theme = {
+  colors: {
+    bg: '#0d0d0f',
+    bgElevated: '#15151a',
+    surface: '#1c1c22',
+    surfaceHover: '#23232b',
+    border: '#2a2a33',
+    borderStrong: '#3a3a45',
+    text: '#f4f4f6',
+    textMuted: '#a8a8b3',
+    textSubtle: '#73737f',
+    primary: '#ef233c',
+    primaryHover: '#ff3a52',
+    primaryDeep: '#a4071a',
+    primaryGlow: 'rgba(239, 35, 60, 0.35)',
+    accent: '#ff8fa3',
+    success: '#3ddc97',
+    danger: '#ff4d4d',
+  },
+  fonts: {
+    body: "'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+    mono: "'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace",
+  },
+  radii: {
+    sm: '6px',
+    md: '12px',
+    lg: '18px',
+    pill: '999px',
+  },
+  shadows: {
+    sm: '0 2px 8px rgba(0, 0, 0, 0.25)',
+    md: '0 8px 24px rgba(0, 0, 0, 0.35)',
+    glow: '0 0 0 1px rgba(239, 35, 60, 0.35), 0 8px 28px rgba(239, 35, 60, 0.18)',
+  },
+  breakpoints: {
+    sm: '640px',
+    md: '768px',
+    lg: '1024px',
+    xl: '1200px',
+  },
+  layout: {
+    maxWidth: '1100px',
+    navHeight: '72px',
+  },
+};
